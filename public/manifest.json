@@ -1,0 +1,24 @@
+{
+  "short_name": "IronPulse",
+  "name": "IronPulse • Workout & Nutrition Tracker",
+  "description": "Daily workout, meal & hydration tracking with offline local database",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512 any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": "/",
+  "scope": "/",
+  "background_color": "#050505",
+  "theme_color": "#f97316",
+  "display": "standalone",
+  "orientation": "portrait"
+}

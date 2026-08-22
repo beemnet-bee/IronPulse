@@ -1,0 +1,7 @@
+{
+  "name": "Workout & Meal Tracker",
+  "description": "Offline-first PWA workout tracker, daily checklist, meal and water logging, and progress charts with local database.",
+  "requestFramePermissions": ["notifications"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
